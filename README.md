@@ -7,6 +7,7 @@ Repositorio público de itinerarios formativos prácticos y progresivos.
 | Curso | Nivel | Dedicación | Contenidos |
 |---|---|---|---|
 | [DevOps desde cero hasta una arquitectura real](devops/curso-devops.md) | Inicial–intermedio | 48 horas | Linux, redes, HTTP/HTTPS, Docker, Nginx, Caddy, Cloudflare, Tailscale, CI/CD, seguridad y operaciones |
+| [OpenCode desde cero](opencode/curso-opencode.md) | Inicial | 2 horas | Interfaz de terminal, sesiones, agentes, Git, permisos y arquitectura del agente |
 
 ## Cómo utilizar los cursos
 
