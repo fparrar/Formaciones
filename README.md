@@ -8,8 +8,11 @@ Repositorio público de itinerarios formativos prácticos y progresivos.
 |---|---|---|---|
 | [DevOps desde cero hasta una arquitectura real](devops/curso-devops.md) | Inicial–intermedio | 48 horas | Linux, redes, HTTP/HTTPS, Docker, Nginx, Caddy, Cloudflare, Tailscale, CI/CD, seguridad y operaciones |
 | [OpenCode desde cero](opencode/curso-opencode.md) | Inicial | 2 horas | Interfaz de terminal, sesiones, agentes, Git, permisos y arquitectura del agente |
+| [Infraestructura de IA](infraestructura-ia/curso-infraestructura-ia.md) | Intermedio | Por módulos | Modelos de lenguaje, memoria y GPU, inferencia, agentes y sistemas distribuidos. En desarrollo. |
 
 ## Cómo utilizar los cursos
+
+En Infraestructura de IA puedes avanzar a tu ritmo con los ejemplos resueltos. Los cursos con laboratorio siguen esta pauta.
 
 1. Lee los objetivos y conceptos del módulo antes de ejecutar comandos.
 2. Realiza los laboratorios en un equipo o entorno aislado.
