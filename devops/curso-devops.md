@@ -596,6 +596,10 @@ Intenta responder antes de consultar las soluciones.
 
 Los tiempos son orientativos: avanza según **competencias demostradas**, no simplemente por horas consumidas.
 
+## Ampliación opcional de Linux
+
+[Administración de Linux con un servicio de prueba](administracion-linux.md) reúne lecturas para cada módulo y tres prácticas sobre procesos, puertos y restauración. Puedes empezar tras el módulo 2 y retomar las comprobaciones en los módulos 7 y 8. Queda fuera de las 48 horas del curso.
+
 ## Biblioteca de recursos recomendados
 
 ### Ruta pedagógica
