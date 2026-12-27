@@ -1,0 +1,8 @@
+#cloud-config
+hostname: aula-nueva
+write_files:
+  - path: /etc/aula-version
+    owner: root:root
+    permissions: '0644'
+    content: |
+      version=1

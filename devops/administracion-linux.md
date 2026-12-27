@@ -8,6 +8,8 @@
 
 ## Qué estudiar según el problema
 
+Para seguir el itinerario completo, abre el [curso de Administración de Linux](../linux/README.md), con 17 capítulos, laboratorios y proyecto final.
+
 | Pregunta de trabajo | Capítulo y página del PDF | Cuándo usarlo en DevOps |
 |---|---|---|
 | ¿Cómo preparo una máquina que pueda reconstruir? | 1 · p. 24 · Instalación | Antes del módulo 1 |

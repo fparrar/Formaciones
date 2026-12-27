@@ -598,6 +598,8 @@ Los tiempos son orientativos: avanza según **competencias demostradas**, no sim
 
 ## Ampliación opcional de Linux
 
+Para seguir el itinerario completo, abre el [curso de Administración de Linux](../linux/README.md), con 17 capítulos, laboratorios y proyecto final.
+
 [Administración de Linux con un servicio de prueba](administracion-linux.md) reúne lecturas para cada módulo y tres prácticas sobre procesos, puertos y restauración. Puedes empezar tras el módulo 2 y retomar las comprobaciones en los módulos 7 y 8. Queda fuera de las 48 horas del curso.
 
 ## Biblioteca de recursos recomendados

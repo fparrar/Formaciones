@@ -1,0 +1,36 @@
+---
+- name: Mantener la portada local
+  hosts: laboratorio
+  gather_facts: false
+  vars:
+    destino: "{{ playbook_dir }}/web"
+    version: "1"
+  tasks:
+    - name: Preparar el directorio
+      ansible.builtin.file:
+        path: "{{ destino }}"
+        state: directory
+        mode: "0750"
+
+    - name: Publicar el contenido
+      ansible.builtin.copy:
+        dest: "{{ destino }}/index.html"
+        content: "aula-v{{ version }}\n"
+        mode: "0640"
+      notify: Registrar cambio
+
+    - name: Leer la portada
+      ansible.builtin.slurp:
+        src: "{{ destino }}/index.html"
+      register: portada
+
+    - name: Comprobar la version aplicada
+      ansible.builtin.assert:
+        that:
+          - (portada.content | b64decode | trim) == ('aula-v' ~ version)
+      when: not ansible_check_mode
+
+  handlers:
+    - name: Registrar cambio
+      ansible.builtin.debug:
+        msg: "Se ha actualizado la portada"

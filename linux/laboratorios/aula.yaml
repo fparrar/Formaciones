@@ -1,0 +1,21 @@
+#cloud-config
+write_files:
+  - path: /opt/aula/index.html
+    permissions: '0644'
+    content: |
+      aula-cloud-v1
+  - path: /etc/systemd/system/aula-cloud.service
+    permissions: '0644'
+    content: |
+      [Unit]
+      Description=Aula cloud
+      [Service]
+      User=nobody
+      WorkingDirectory=/opt/aula
+      ExecStart=/usr/bin/python3 -m http.server 18084 --bind 127.0.0.1
+      Restart=on-failure
+      [Install]
+      WantedBy=multi-user.target
+runcmd:
+  - [systemctl, daemon-reload]
+  - [systemctl, enable, --now, aula-cloud.service]
